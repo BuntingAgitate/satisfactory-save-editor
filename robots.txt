@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://buntingagitate.github.io/satisfactory-save-editor/sitemap.xml

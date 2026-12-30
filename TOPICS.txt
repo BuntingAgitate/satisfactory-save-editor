@@ -1,0 +1,15 @@
+satisfactory-save-editor
+satisfactory-save
+save-editor
+saved-profiles
+quick-restore
+comparison-view
+backup-list
+search-filter
+export-list
+satisfactory
+satisfactory-windows
+satisfactory-tool
+satisfactory-save-windows
+satisfactory-save-tool
+satisfactory-config-editor
